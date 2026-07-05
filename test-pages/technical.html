@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Browser SDK Technical Notes</title>
+  </head>
+  <body>
+    <main>
+      <h1>Browser SDK Technical Notes</h1>
+      <p>
+        The browser extension injects a content script after the user triggers
+        translation from the toolbar popup.
+      </p>
+      <pre><code>const result = await translatePage(tabId);</code></pre>
+      <p>
+        API latency is reduced through streaming, caching, and conservative batch sizes.
+      </p>
+    </main>
+  </body>
+</html>

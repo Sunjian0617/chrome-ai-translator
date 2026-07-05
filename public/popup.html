@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI 上下文翻译</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header>
+        <h1>AI 上下文翻译</h1>
+        <p>翻译英文选区、解释中文选区，或将当前英文网页翻译为双语对照。</p>
+      </header>
+      <button id="translate-page" type="button">翻译当前网页</button>
+      <button id="restore-page" type="button">恢复原文</button>
+      <button id="open-options" type="button">设置</button>
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

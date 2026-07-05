@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+dist.zip
+*.zip
+
+# Local and generated artifacts
+output/
+.superpowers/
+docs/superpowers/
+.DS_Store
+*.log
+
+# Local configuration and secrets
+.env
+.env.*
+*.local
+
+# Editor and OS files
+.idea/
+.vscode/

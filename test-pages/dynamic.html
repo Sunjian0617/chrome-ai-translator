@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Dynamic Content Test</title>
+  </head>
+  <body>
+    <main>
+      <h1>Dynamic Content Test</h1>
+      <p>
+        Initial content explains that dynamic pages may update after translation starts.
+      </p>
+      <button id="add-content" type="button">Add content</button>
+      <section id="dynamic-region"></section>
+    </main>
+    <script>
+      document.getElementById("add-content").addEventListener("click", () => {
+        const paragraph = document.createElement("p");
+        paragraph.textContent =
+          "The newly inserted paragraph should be detected when translation is triggered again.";
+        document.getElementById("dynamic-region").append(paragraph);
+      });
+    </script>
+  </body>
+</html>

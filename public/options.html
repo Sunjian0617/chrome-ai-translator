@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AI 上下文翻译设置</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main class="options-shell">
+      <h1>AI 上下文翻译设置</h1>
+      <form id="options-form">
+        <label>
+          模型供应商
+          <select id="provider"></select>
+        </label>
+        <label>
+          API 密钥
+          <input id="api-key" type="password" autocomplete="off" />
+        </label>
+        <label>
+          接口地址
+          <input id="base-url" type="url" placeholder="https://api.example.com/v1" />
+        </label>
+        <label>
+          模型名称
+          <input id="model" type="text" />
+        </label>
+        <label>
+          目标语言
+          <select id="target-language">
+            <option value="zh-CN">简体中文</option>
+            <option value="zh-TW">繁体中文</option>
+            <option value="ja">日文</option>
+            <option value="ko">韩文</option>
+            <option value="custom">自定义</option>
+          </select>
+        </label>
+        <label class="checkbox-row">
+          <input id="selection-auto-translate" type="checkbox" />
+          启用划词按键翻译
+        </label>
+        <label>
+          划词触发按键
+          <select id="selection-trigger-key">
+            <option value="Control">Ctrl</option>
+            <option value="Alt">Alt</option>
+            <option value="Shift">Shift</option>
+            <option value="Meta">Command / Windows</option>
+            <option value="custom">自定义</option>
+          </select>
+        </label>
+        <label>
+          自定义触发键
+          <input
+            id="selection-custom-trigger-key"
+            type="text"
+            placeholder="点击后按自定义键，Delete/Backspace 清除"
+            autocomplete="off"
+            readonly
+          />
+        </label>
+        <label>
+          翻译当前网页快捷键
+          <input
+            id="page-translate-shortcut"
+            type="text"
+            placeholder="点击后按 2 到 3 个键，Delete/Backspace 清除"
+            autocomplete="off"
+            readonly
+          />
+        </label>
+        <div class="actions">
+          <button type="submit">保存</button>
+          <button id="clear-cache" type="button">清空本地缓存</button>
+        </div>
+      </form>
+      <p id="status" class="status" aria-live="polite"></p>
+      <p class="privacy-note">
+        只有在你点击翻译，或选中文本后按触发键时，相关文本才会发送到你配置的模型服务。
+        API 密钥和缓存只保存在当前浏览器本地。
+      </p>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
